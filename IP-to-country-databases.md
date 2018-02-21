@@ -10,7 +10,7 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(
-    new DbIpCSVFileSource(@"D:\files\dbip-country-2018-02.csv.gz"))
+    new DbIpCSVFileSource(@"D:\files\dbip-country-2018-02.csv.gz")
 );
 ```
 
@@ -23,7 +23,7 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(
-    new IP2IQCSVFileSource(@"D:\files\ip2-cc.csv.gz"))
+    new IP2IQCSVFileSource(@"D:\files\ip2-cc.csv.gz")
 );
 ```
 
@@ -36,20 +36,20 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(
-    new LudostCSVFileSource(@"D:\files\country.db.gz"))
+    new LudostCSVFileSource(@"D:\files\country.db.gz")
 );
 ```
 
 ## [IPToASN](https://iptoasn.com/)
 
 Data source: `IpToAsnCSVFileSource`
-* https://iptoasn.com/data/ip2country-v4.tsv.gz (IPv4 data)
-* https://iptoasn.com/data/ip2country-v6.tsv.gz (IPv6 data)
+* https://iptoasn.com/data/ip2country-v4.tsv.gz
+* https://iptoasn.com/data/ip2country-v6.tsv.gz
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new IpToAsnCSVFileSource(@"D:\files\ip2country-v4.tsv.gz")),
-    new IpToAsnCSVFileSource(@"D:\files\ip2country-v6.tsv.gz"))
+    new IpToAsnCSVFileSource(@"D:\files\ip2country-v4.tsv.gz"),
+    new IpToAsnCSVFileSource(@"D:\files\ip2country-v6.tsv.gz")
 });
 ```
 
@@ -62,7 +62,7 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(
-    new MarkusGoCSVFileSource(@"D:\files\ip2country.zip"))
+    new MarkusGoCSVFileSource(@"D:\files\ip2country.zip")
 );
 ```
 
@@ -76,8 +76,8 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPCountryCSV.zip")),
-    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPv6.csv.gz"))
+    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPCountryCSV.zip"),
+    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPv6.csv.gz")
 });
 ```
 
@@ -94,11 +94,11 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new RegistryCSVFileSource(@"D:\files\delegated-ripencc-extended-latest")),
-    new RegistryCSVFileSource(@"D:\files\delegated-apnic-extended-latest")),
-    new RegistryCSVFileSource(@"D:\files\delegated-arin-extended-latest")),
-    new RegistryCSVFileSource(@"D:\files\delegated-lacnic-extended-latest")),
-    new RegistryCSVFileSource(@"D:\files\delegated-afrinic-extended-latest"))
+    new RegistryCSVFileSource(@"D:\files\delegated-ripencc-extended-latest"),
+    new RegistryCSVFileSource(@"D:\files\delegated-apnic-extended-latest"),
+    new RegistryCSVFileSource(@"D:\files\delegated-arin-extended-latest"),
+    new RegistryCSVFileSource(@"D:\files\delegated-lacnic-extended-latest"),
+    new RegistryCSVFileSource(@"D:\files\delegated-afrinic-extended-latest")
 });
 ```
 
@@ -114,7 +114,7 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new WebNet77IPv4CSVFileSource(@"D:\files\IpToCountry.csv.gz")),
-    new WebNet77IPv6CSVFileSource(@"D:\files\IpToCountry.6R.csv.gz"))
+    new WebNet77IPv4CSVFileSource(@"D:\files\IpToCountry.csv.gz"),
+    new WebNet77IPv6CSVFileSource(@"D:\files\IpToCountry.6R.csv.gz")
 });
 ```

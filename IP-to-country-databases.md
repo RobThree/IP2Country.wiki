@@ -1,4 +1,4 @@
-# [DB-IP](https://db-ip.com/)
+## [DB-IP](https://db-ip.com/)
 
 Data source: `WebNet77IPv4CSVFileSource`
 * http://software77.net/geo-ip/?DL=1
@@ -14,7 +14,7 @@ var resolver = new IP2CountryResolver(
 );
 ```
 
-# [IP2IQ](http://www.ip2iq.com/)
+## [IP2IQ](http://www.ip2iq.com/)
 
 Data source: `IP2IQCSVFileSource`
 * http://www.ip2iq.com/get?ip2-cc.csv.gz
@@ -27,7 +27,7 @@ var resolver = new IP2CountryResolver(
 );
 ```
 
-# [Ludost](https://ip.ludost.net/)
+## [Ludost](https://ip.ludost.net/)
 
 Data source: `LudostCSVFileSource`
 * https://ip.ludost.net/raw/country.db.gz
@@ -40,7 +40,7 @@ var resolver = new IP2CountryResolver(
 );
 ```
 
-# [IPToASN](https://iptoasn.com/)
+## [IPToASN](https://iptoasn.com/)
 
 Data source: `IpToAsnCSVFileSource`
 * https://iptoasn.com/data/ip2country-v4.tsv.gz (IPv4 data)
@@ -53,7 +53,7 @@ var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
 });
 ```
 
-# [Markus Go's ip-countryside](https://github.com/Markus-Go/ip-countryside/)
+## [Markus Go's ip-countryside](https://github.com/Markus-Go/ip-countryside/)
 
 Data source: `MarkusGoCSVFileSource`
 * https://github.com/Markus-Go/ip-countryside/blob/downloads/ip2country.zip?raw=true
@@ -66,7 +66,7 @@ var resolver = new IP2CountryResolver(
 );
 ```
 
-# [MaxMind](https://www.maxmind.com/)
+## [MaxMind](https://www.maxmind.com/)
 
 Data source: `MaxMindGeoLiteIPCSVFileSource`
 * http://geolite.maxmind.com/download/geoip/database/GeoIPCountryCSV.zip
@@ -81,7 +81,7 @@ var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
 });
 ```
 
-# Registries (RIPE, APNIC, ARIN, LACNIC and AFRINIC)
+## Registries (RIPE, APNIC, ARIN, LACNIC and AFRINIC)
 
 Data source: `RegistryCSVFileSource`
 * http://ftp.ripe.net/ripe/stats/delegated-ripencc-extended-latest
@@ -102,7 +102,7 @@ var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
 });
 ```
 
-# [WebNet77](https://webnet77.net/geo-ip/)
+## [WebNet77](https://webnet77.net/geo-ip/)
 
 Data source: `WebNet77IPv4CSVFileSource`
 * http://software77.net/geo-ip/?DL=1

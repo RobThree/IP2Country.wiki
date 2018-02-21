@@ -11,7 +11,7 @@ Example:
 ```c#
 var resolver = new IP2CountryResolver(
     new DbIpCSVFileSource(@"D:\files\dbip-country-2018-02.csv.gz"))
-)
+);
 ```
 
 # [IP2IQ](http://www.ip2iq.com/)
@@ -24,7 +24,7 @@ Example:
 ```c#
 var resolver = new IP2CountryResolver(
     new IP2IQCSVFileSource(@"D:\files\ip2-cc.csv.gz"))
-)
+);
 ```
 
 # [Ludost](https://ip.ludost.net/)
@@ -37,7 +37,7 @@ Example:
 ```c#
 var resolver = new IP2CountryResolver(
     new LudostCSVFileSource(@"D:\files\country.db.gz"))
-)
+);
 ```
 
 # [IPToASN](https://iptoasn.com/)
@@ -50,7 +50,7 @@ Data source: `IpToAsnCSVFileSource`
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
     new IpToAsnCSVFileSource(@"D:\files\ip2country-v4.tsv.gz")),
     new IpToAsnCSVFileSource(@"D:\files\ip2country-v6.tsv.gz"))
-})
+});
 ```
 
 # [Markus Go's ip-countryside](https://github.com/Markus-Go/ip-countryside/)
@@ -63,7 +63,7 @@ Example:
 ```c#
 var resolver = new IP2CountryResolver(
     new MarkusGoCSVFileSource(@"D:\files\ip2country.zip"))
-)
+);
 ```
 
 # [MaxMind](https://www.maxmind.com/)
@@ -78,7 +78,7 @@ Example:
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
     new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPCountryCSV.zip")),
     new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPv6.csv.gz"))
-})
+});
 ```
 
 # Registries (RIPE, APNIC, ARIN, LACNIC and AFRINIC)
@@ -99,7 +99,7 @@ var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
     new RegistryCSVFileSource(@"D:\files\delegated-arin-extended-latest")),
     new RegistryCSVFileSource(@"D:\files\delegated-lacnic-extended-latest")),
     new RegistryCSVFileSource(@"D:\files\delegated-afrinic-extended-latest"))
-})
+});
 ```
 
 # [WebNet77](https://webnet77.net/geo-ip/)
@@ -116,5 +116,5 @@ Example:
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
     new WebNet77IPv4CSVFileSource(@"D:\files\IpToCountry.csv.gz")),
     new WebNet77IPv6CSVFileSource(@"D:\files\IpToCountry.6R.csv.gz"))
-})
+});
 ```

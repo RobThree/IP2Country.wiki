@@ -27,6 +27,30 @@ var resolver = new IP2CountryResolver(
 );
 ```
 
+## [IP2Location.Lite](https://lite.ip2location.com/)
+
+Data source: `IP2LocationFileSource`
+* https://lite.ip2location.com/download?db=db1&type=csv&version=4
+* https://lite.ip2location.com/download?db=db3&type=csv&version=4
+* https://lite.ip2location.com/download?db=db5&type=csv&version=4
+* https://lite.ip2location.com/download?db=db9&type=csv&version=4
+* https://lite.ip2location.com/download?db=db11&type=csv&version=4
+* https://lite.ip2location.com/download?db=db1&type=csv&version=6
+* https://lite.ip2location.com/download?db=db3&type=csv&version=6
+* https://lite.ip2location.com/download?db=db5&type=csv&version=6
+* https://lite.ip2location.com/download?db=db9&type=csv&version=6
+* https://lite.ip2location.com/download?db=db11&type=csv&version=6
+
+See [IP2Location LITE Support](https://github.com/RobThree/IP2Country/issues/1#issuecomment-470929273) for more information. You'll need an account to download these files.
+
+Example:
+
+```c#
+var resolver = new IP2CountryResolver(
+    new IP2LocationFileSource(@"D:\files\IP2LOCATION-LITE-DB11.CSV")
+);
+```
+
 ## [Ludost](https://ip.ludost.net/)
 
 Data source: `LudostCSVFileSource`

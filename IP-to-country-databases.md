@@ -93,8 +93,8 @@ var resolver = new IP2CountryResolver(
 ## [MaxMind](https://www.maxmind.com/)
 
 Data source: `MaxMindGeoLiteIPFileSource`
-* http://geolite.maxmind.com/download/geoip/database/GeoIPCountryCSV.zip
-* http://geolite.maxmind.com/download/geoip/database/GeoIPv6.csv.gz
+* https://geolite.maxmind.com/download/geoip/database/GeoLite2-City-CSV.zip
+* https://geolite.maxmind.com/download/geoip/database/GeoLite2-Country-CSV.zip
 
 Example:
 

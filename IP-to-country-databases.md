@@ -92,9 +92,7 @@ var resolver = new IP2CountryResolver(
 
 ## [MaxMind](https://www.maxmind.com/)
 
-**NOTE**: [GeoLite Legacy databases were discontinued on January 2, 2019](https://support.maxmind.com/geolite-legacy-discontinuation-notice/). We'll add support for the newer format in the near future.
-
-Data source: `MaxMindGeoLiteIPCSVFileSource`
+Data source: `MaxMindGeoLiteIPFileSource`
 * http://geolite.maxmind.com/download/geoip/database/GeoIPCountryCSV.zip
 * http://geolite.maxmind.com/download/geoip/database/GeoIPv6.csv.gz
 
@@ -102,10 +100,12 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPCountryCSV.zip"),
-    new MaxMindGeoLiteIPCSVFileSource(@"D:\files\GeoIPv6.csv.gz")
+    new MaxMindGeoLiteIPFileSource(@"C:\Users\Rob\Desktop\MaxMind\GeoLite2-City-CSV_20190305.zip"),
+    new MaxMindGeoLiteIPFileSource(@"C:\Users\Rob\Desktop\MaxMind\GeoLite2-Country-CSV_20190305.zip")
 });
 ```
+
+Note that the constructor allows you to specify your preferred language (as long as it's included in the files obviously) and wether you want to read only IPv4 or IPv6 data or both.
 
 ## Registries (RIPE, APNIC, ARIN, LACNIC and AFRINIC)
 

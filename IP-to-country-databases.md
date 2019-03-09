@@ -100,8 +100,8 @@ Example:
 
 ```c#
 var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new MaxMindGeoLiteIPFileSource(@"C:\Users\Rob\Desktop\MaxMind\GeoLite2-City-CSV_20190305.zip"),
-    new MaxMindGeoLiteIPFileSource(@"C:\Users\Rob\Desktop\MaxMind\GeoLite2-Country-CSV_20190305.zip")
+    new MaxMindGeoLiteIPFileSource(@"D:\files\GeoLite2-City-CSV_20190305.zip"),
+    new MaxMindGeoLiteIPFileSource(@"D:\files\GeoLite2-Country-CSV_20190305.zip")
 });
 ```
 

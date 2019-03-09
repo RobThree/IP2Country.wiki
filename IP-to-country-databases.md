@@ -92,6 +92,8 @@ var resolver = new IP2CountryResolver(
 
 ## [MaxMind](https://www.maxmind.com/)
 
+**NOTE**: [GeoLite Legacy databases were discontinued on January 2, 2019](https://support.maxmind.com/geolite-legacy-discontinuation-notice/). We'll add support for the newer format in the near future.
+
 Data source: `MaxMindGeoLiteIPCSVFileSource`
 * http://geolite.maxmind.com/download/geoip/database/GeoIPCountryCSV.zip
 * http://geolite.maxmind.com/download/geoip/database/GeoIPv6.csv.gz

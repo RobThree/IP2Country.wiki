@@ -99,10 +99,20 @@ Data source: `MaxMindGeoLiteIPFileSource`
 Example:
 
 ```c#
-var resolver = new IP2CountryResolver(new IIP2CountryDataSource[] {
-    new MaxMindGeoLiteIPFileSource(@"D:\files\GeoLite2-City-CSV_20190305.zip"),
-    new MaxMindGeoLiteIPFileSource(@"D:\files\GeoLite2-Country-CSV_20190305.zip")
-});
+var resolver = new IP2CountryResolver(
+    // City level file
+    new MaxMindGeoLiteFileSource(@"D:\files\GeoLite2-City-CSV_20190305.zip")
+);
+// OR:
+var resolver = new IP2CountryResolver(
+    // Country level file
+    new MaxMindGeoLiteFileSource(@"D:\files\GeoLite2-Country-CSV_20190305.zip")
+);
+// OR:
+var resolver = new IP2CountryResolver(
+    // ASN file (doesn't contain country info)
+    new MaxMindGeoLiteFileSource(@"D:\files\GeoLite2-ASN-CSV_20190305.zip")
+);
 ```
 
 Note that the constructor allows you to specify your preferred language (as long as it's included in the files obviously) and wether you want to read only IPv4 or IPv6 data or both.

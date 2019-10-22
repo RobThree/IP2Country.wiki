@@ -1,16 +1,13 @@
 ## [DB-IP](https://db-ip.com/)
 
-Data source: `WebNet77IPv4CSVFileSource`
-* http://software77.net/geo-ip/?DL=1
-
-Data source: `WebNet77IPv6CSVFileSource`
-* http://software77.net/geo-ip/?DL=7
+Data source: `DbIpCSVFileSource`
+* https://download.db-ip.com/free/dbip-country-lite-2019-10.csv.gz
 
 Example:
 
 ```c#
 var resolver = new IP2CountryResolver(
-    new DbIpCSVFileSource(@"D:\files\dbip-country-2018-02.csv.gz")
+    new DbIpCSVFileSource(@"D:\files\dbip-country-lite-2019-10.csv.gz")
 );
 ```
 
